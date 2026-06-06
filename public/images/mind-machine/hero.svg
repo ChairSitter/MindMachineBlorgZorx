@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565c0"/>
+      <stop offset="100%" stop-color="#4fc3f7"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="60" cy="60" r="52" stroke="#4fc3f7" stroke-width="2" fill="#0a1628" filter="url(#glow)"/>
+  <path d="M35 55 Q60 25 85 55 Q70 75 60 70 Q50 75 35 55Z" fill="url(#g)" opacity="0.9"/>
+  <circle cx="48" cy="52" r="6" fill="#4fc3f7"/>
+  <circle cx="72" cy="52" r="6" fill="#4fc3f7"/>
+  <path d="M45 78 Q60 88 75 78" stroke="#81d4fa" stroke-width="2" fill="none"/>
+  <line x1="60" y1="8" x2="60" y2="20" stroke="#29b6f6" stroke-width="2"/>
+  <line x1="60" y1="100" x2="60" y2="112" stroke="#29b6f6" stroke-width="2"/>
+  <line x1="8" y1="60" x2="20" y2="60" stroke="#29b6f6" stroke-width="2"/>
+  <line x1="100" y1="60" x2="112" y2="60" stroke="#29b6f6" stroke-width="2"/>
+</svg>

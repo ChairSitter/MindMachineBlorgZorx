@@ -1,0 +1,21 @@
+{
+  "title": "About This Universe",
+  "sections": [
+    {
+      "heading": "The Split",
+      "body": "This site hosts two flagship realities: The Mind Machine—a retro-future robotic brain in blacks and electric blues—and BlorgZorx, where Mr. Blorg (purple) and Mr. Zorx (green) rule a dual empire of clashing aesthetics."
+    },
+    {
+      "heading": "Val & Bernhard",
+      "body": "A smaller retro strip zone for Val and Bernhard's newspaper-comic adventures—halftone, deadpan, and deliberately out of step with the neon empires."
+    },
+    {
+      "heading": "For Web Admins",
+      "body": "Comics live in JSON under content/. Add images to public/images/, then add or edit a series entry with title, slug, cover, and a pages array. New universes can follow the same pattern. See ADMIN.md for step-by-step instructions."
+    },
+    {
+      "heading": "Contact",
+      "body": "Replace this block in content/about.json with your email or social links when ready."
+    }
+  ]
+}

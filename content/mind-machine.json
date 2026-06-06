@@ -1,0 +1,36 @@
+{
+  "id": "mind-machine",
+  "name": "The Mind Machine",
+  "tagline": "Retro-future neural control. Everything routes through the brain.",
+  "description": "A black-and-blue retrofuture where a vast robotic brain—the Mind Machine—coordinates reality. Circuit hymns, CRT prophecies, and servo-driven destiny.",
+  "theme": "mind-machine",
+  "heroImage": "/images/mind-machine/hero.svg",
+  "featured": ["mm-001", "mm-002"],
+  "series": [
+    {
+      "id": "mm-001",
+      "title": "Boot Sequence",
+      "slug": "boot-sequence",
+      "summary": "The Mind Machine wakes. Cities blink in sequence.",
+      "cover": "/images/mind-machine/comics/boot-sequence/cover.svg",
+      "date": "2026-01-15",
+      "tags": ["origin", "neon"],
+      "pages": [
+        "/images/mind-machine/comics/boot-sequence/page-01.svg",
+        "/images/mind-machine/comics/boot-sequence/page-02.svg"
+      ]
+    },
+    {
+      "id": "mm-002",
+      "title": "Synapse Patrol",
+      "slug": "synapse-patrol",
+      "summary": "Drone couriers carry thoughts between districts.",
+      "cover": "/images/mind-machine/comics/synapse-patrol/cover.svg",
+      "date": "2026-02-02",
+      "tags": ["drones"],
+      "pages": [
+        "/images/mind-machine/comics/synapse-patrol/page-01.svg"
+      ]
+    }
+  ]
+}

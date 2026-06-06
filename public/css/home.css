@@ -1,0 +1,229 @@
+/* ── Split landing: Mind Machine | BlorgZorx ── */
+.landing {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-split {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 0;
+}
+
+.landing-half {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  text-align: center;
+  overflow: hidden;
+  transition: filter var(--transition);
+}
+
+.landing-half::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+.landing-half a.landing-link {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+.landing-half:hover {
+  filter: brightness(1.08);
+}
+
+/* Mind Machine half */
+.landing-mm {
+  background: linear-gradient(160deg, #030308 0%, #0a1628 40%, #05101f 100%);
+  color: #b3e5fc;
+  border-right: 2px solid #1565c0;
+}
+
+.landing-mm::before {
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(79, 195, 247, 0.03) 2px,
+    rgba(79, 195, 247, 0.03) 4px
+  );
+}
+
+.landing-mm .landing-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  text-shadow: 0 0 30px rgba(79, 195, 247, 0.6);
+  color: #4fc3f7;
+}
+
+.landing-mm .landing-tagline {
+  font-size: 0.95rem;
+  max-width: 28ch;
+  opacity: 0.85;
+}
+
+.landing-mm .brain-icon {
+  width: 120px;
+  height: 120px;
+  filter: drop-shadow(0 0 20px rgba(33, 150, 243, 0.5));
+}
+
+.landing-mm .scanline {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    transparent 50%,
+    rgba(0, 0, 0, 0.1) 50%
+  );
+  background-size: 100% 4px;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+/* BlorgZorx half — purple | green split within */
+.landing-bz {
+  display: grid;
+  grid-template-rows: 1fr;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+}
+
+.bz-blorg,
+.bz-zorx {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.bz-blorg {
+  background: linear-gradient(180deg, #1a0a2e 0%, #2d1b4e 50%, #1a0a2e 100%);
+  color: #e1bee7;
+  border-right: 2px solid #7c4dff;
+}
+
+.bz-zorx {
+  background: linear-gradient(180deg, #0a1f12 0%, #1b3d24 50%, #0a1f12 100%);
+  color: #a5d6a7;
+}
+
+.bz-blorg .landing-title,
+.bz-zorx .landing-title {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  letter-spacing: 0.08em;
+}
+
+.bz-blorg .landing-title {
+  color: #ce93d8;
+  text-shadow: 0 0 24px rgba(179, 136, 255, 0.5);
+}
+
+.bz-zorx .landing-title {
+  color: #69f0ae;
+  text-shadow: 0 0 24px rgba(105, 240, 174, 0.4);
+}
+
+.landing-bz-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.landing-bz-wrapper {
+  position: relative;
+  display: contents;
+}
+
+.landing-bz-full {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  min-height: 100%;
+}
+
+.landing-bz-full > a.landing-link-bz {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+}
+
+/* Secondary strip: Val & Store */
+.landing-secondary {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1.25rem;
+  background: #08080c;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  flex-wrap: wrap;
+}
+
+.landing-secondary a {
+  font-size: 0.85rem;
+  opacity: 0.75;
+  transition: var(--transition);
+}
+
+.landing-secondary a:hover {
+  opacity: 1;
+}
+
+.landing-secondary .val-link {
+  font-family: var(--font-retro);
+  color: #d4a574;
+}
+
+.landing-secondary .store-link {
+  color: #ffab40;
+}
+
+@media (max-width: 900px) {
+  .landing-split {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .landing-mm {
+    border-right: none;
+    border-bottom: 2px solid #1565c0;
+    min-height: 45vh;
+  }
+
+  .landing-bz-full {
+    min-height: 45vh;
+  }
+}

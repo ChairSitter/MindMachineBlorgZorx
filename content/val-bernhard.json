@@ -1,0 +1,23 @@
+{
+  "id": "val-bernhard",
+  "name": "Val & Bernhard",
+  "tagline": "Retro ink. Modern nonsense.",
+  "description": "A classic newspaper-strip energy—halftone hearts, deadpan Bernhard, and Val who absolutely did not read the room.",
+  "theme": "val-bernhard",
+  "heroImage": "/images/val-bernhard/hero.svg",
+  "featured": ["vb-001"],
+  "series": [
+    {
+      "id": "vb-001",
+      "title": "Sunday Funnies, Monday Regrets",
+      "slug": "sunday-funnies",
+      "summary": "Val pitches a business. Bernhard holds the newspaper like a shield.",
+      "cover": "/images/val-bernhard/comics/sunday-funnies/cover.svg",
+      "date": "2026-02-20",
+      "tags": ["retro", "slice-of-life"],
+      "pages": [
+        "/images/val-bernhard/comics/sunday-funnies/page-01.svg"
+      ]
+    }
+  ]
+}

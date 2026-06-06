@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Val &amp; Bernhard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Orbitron:wght@500;700&family=Special+Elite&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/css/themes.css" />
+  </head>
+  <body class="theme-val-bernhard">
+    <header class="site-header">
+      <div class="site-logo"></div>
+      <button class="nav-toggle" type="button" aria-label="Toggle menu">Menu</button>
+      <nav class="site-nav" aria-label="Main"></nav>
+    </header>
+
+    <main>
+      <section class="universe-hero container">
+        <img id="universe-hero-img" src="/images/val-bernhard/hero.svg" alt="" width="220" height="100" style="margin: 0 auto 1rem; display: block" />
+        <h1 class="section-title" id="universe-name">Val &amp; Bernhard</h1>
+        <p class="section-lead" id="universe-tagline"></p>
+        <p id="universe-description"></p>
+      </section>
+
+      <section class="container" style="padding-bottom: 4rem">
+        <h2 class="section-title" style="font-size: 1.25rem">Strips</h2>
+        <div class="comic-grid" id="comic-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer"></footer>
+    <script type="module">
+      import { initNav } from '/js/nav.js';
+      import { loadUniverse } from '/js/content.js';
+      import { renderComicGrid } from '/js/comics.js';
+
+      initNav('/val-bernhard/');
+      const u = await loadUniverse('val-bernhard');
+      document.getElementById('universe-name').textContent = u.name;
+      document.getElementById('universe-tagline').textContent = u.tagline;
+      document.getElementById('universe-description').textContent = u.description;
+      if (u.heroImage) document.getElementById('universe-hero-img').src = u.heroImage;
+      await renderComicGrid(document.getElementById('comic-grid'), 'val-bernhard');
+    </script>
+  </body>
+</html>

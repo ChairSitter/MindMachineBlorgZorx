@@ -1,0 +1,15 @@
+{
+  "name": "mind-machine-blorgzorx",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "The Mind Machine / BlorgZorx comic universe site",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}

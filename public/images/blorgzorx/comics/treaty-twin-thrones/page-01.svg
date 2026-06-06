@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100">
+  <rect width="800" height="1100" fill="#1a1028"/>
+  <rect x="40" y="40" width="720" height="1020" fill="none" stroke="#b388ff" stroke-width="3" stroke-dasharray="12 8"/>
+  <text x="400" y="120" text-anchor="middle" font-family="system-ui,sans-serif" font-size="36" fill="#b388ff">Treaty of the Twin Thrones</text>
+  <text x="400" y="180" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" fill="#f3e5f5" opacity="0.7">Page 1 of 2</text>
+  <text x="400" y="540" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#f3e5f5" opacity="0.5">Replace with your comic art</text>
+  <text x="400" y="580" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#f3e5f5" opacity="0.4">public/images/…</text>
+</svg>

@@ -1,0 +1,55 @@
+{
+  "title": "The Store",
+  "subtitle": "Totally real products. Definitely not fake AI ads.",
+  "disclaimer": "All items are fictional. Purchasing voids warranty and possibly reality.",
+  "ads": [
+    {
+      "id": "ad-001",
+      "headline": "NeuroLint™ — Lint for Your Thoughts",
+      "body": "The Mind Machine recommends NeuroLint. Roll it across synapses. Collects 47% more intrusive ideas.*",
+      "cta": "Subscribe Forever",
+      "price": "$∞/mo",
+      "badge": "As Seen in Dreams"
+    },
+    {
+      "id": "ad-002",
+      "headline": "Mr. Blorg's Blob Polish",
+      "body": "Achieve maximum wobble. Now with lavender-scented viscosity. Mr. Zorx refuses to endorse this product.",
+      "cta": "Squish to Buy",
+      "price": "3 jelly coins",
+      "badge": "Purple Side Only"
+    },
+    {
+      "id": "ad-003",
+      "headline": "ZorxScale CRM for Cold-Blooded Closers",
+      "body": "Pipeline your prey. Automated hiss follow-ups. Integrates with BlorgZorx Dual Empire tax law (all 900 pages).",
+      "cta": "Deploy Claw",
+      "price": "1 emerald / seat",
+      "badge": "Green Side Certified"
+    },
+    {
+      "id": "ad-004",
+      "headline": "Val's Instant Confidence (Bernhard Not Included)",
+      "body": "Spray once. Talk for six hours. Side effects may include Bernhard leaving the room.",
+      "cta": "Overpromise Now",
+      "price": "$4.99 + dignity",
+      "badge": "Retro Comic Special"
+    },
+    {
+      "id": "ad-005",
+      "headline": "GPT-9000: Guesses Your Lunch",
+      "body": "Our goofy AI watched you blink and thinks you want a sandwich. It is always a sandwich.",
+      "cta": "Train on Sandwiches",
+      "price": "Free* (*your data)",
+      "badge": "Hallucination Friendly"
+    },
+    {
+      "id": "ad-006",
+      "headline": "CRT Soul Restoration Kit",
+      "body": "Flicker your aura back to 1987. Includes scanline incense and a warranty readable only on curved glass.",
+      "cta": "Warm Up Tubes",
+      "price": "$12.87",
+      "badge": "Mind Machine Approved"
+    }
+  ]
+}

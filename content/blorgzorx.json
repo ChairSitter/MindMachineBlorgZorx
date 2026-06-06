@@ -1,0 +1,36 @@
+{
+  "id": "blorgzorx",
+  "name": "BlorgZorx",
+  "tagline": "Mr. Blorg and Mr. Zorx—two styles, one ridiculous empire.",
+  "description": "A universe split down the middle: Mr. Blorg's purple blob aesthetic versus Mr. Zorx's green reptilian precision. Their dual empire expands in competing fabulousness.",
+  "theme": "blorgzorx",
+  "heroImage": "/images/blorgzorx/hero.svg",
+  "characters": {
+    "blorg": {
+      "name": "Mr. Blorg",
+      "color": "purple",
+      "bio": "Blobby, benevolent chaos. Soft edges, hard opinions."
+    },
+    "zorx": {
+      "name": "Mr. Zorx",
+      "color": "green",
+      "bio": "Reptilian refinement. Scales, schemes, spreadsheets."
+    }
+  },
+  "featured": ["bz-001"],
+  "series": [
+    {
+      "id": "bz-001",
+      "title": "Treaty of the Twin Thrones",
+      "slug": "treaty-twin-thrones",
+      "summary": "Blorg signs in jelly ink. Zorx signs with a ceremonial claw.",
+      "cover": "/images/blorgzorx/comics/treaty-twin-thrones/cover.svg",
+      "date": "2026-03-01",
+      "tags": ["empire", "diplomacy"],
+      "pages": [
+        "/images/blorgzorx/comics/treaty-twin-thrones/page-01.svg",
+        "/images/blorgzorx/comics/treaty-twin-thrones/page-02.svg"
+      ]
+    }
+  ]
+}

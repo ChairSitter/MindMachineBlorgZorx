@@ -1,0 +1,10 @@
+{
+  "main": [
+    { "label": "Home", "href": "/" },
+    { "label": "The Mind Machine", "href": "/mind-machine/" },
+    { "label": "BlorgZorx", "href": "/blorgzorx/" },
+    { "label": "Val & Bernhard", "href": "/val-bernhard/" },
+    { "label": "Store", "href": "/store/" },
+    { "label": "About", "href": "/about.html" }
+  ]
+}

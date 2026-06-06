@@ -1,0 +1,255 @@
+/* ── The Mind Machine theme ── */
+body.theme-mind-machine {
+  background: linear-gradient(180deg, #030308 0%, #0a1628 100%);
+  color: #e3f2fd;
+}
+
+body.theme-mind-machine .site-header {
+  border-bottom-color: rgba(79, 195, 247, 0.2);
+}
+
+body.theme-mind-machine .site-nav a[aria-current="page"],
+body.theme-mind-machine .site-nav a:hover {
+  background: rgba(79, 195, 247, 0.12);
+  color: #4fc3f7;
+}
+
+body.theme-mind-machine .section-title {
+  color: #4fc3f7;
+  text-shadow: 0 0 40px rgba(33, 150, 243, 0.3);
+}
+
+body.theme-mind-machine .comic-card {
+  background: rgba(10, 30, 50, 0.6);
+  border-color: rgba(79, 195, 247, 0.2);
+}
+
+body.theme-mind-machine .btn-primary {
+  background: linear-gradient(135deg, #1565c0, #0277bd);
+  color: #fff;
+  box-shadow: 0 0 20px rgba(33, 150, 243, 0.4);
+}
+
+body.theme-mind-machine .btn-primary:hover:not(:disabled) {
+  box-shadow: 0 0 30px rgba(33, 150, 243, 0.6);
+}
+
+body.theme-mind-machine .universe-hero {
+  background: radial-gradient(ellipse at top, rgba(21, 101, 192, 0.2), transparent 60%);
+}
+
+/* ── BlorgZorx theme ── */
+body.theme-blorgzorx {
+  background: #0c0c10;
+  color: #f3e5f5;
+}
+
+body.theme-blorgzorx .site-header {
+  background: linear-gradient(90deg, rgba(45, 27, 78, 0.95) 50%, rgba(27, 61, 36, 0.95) 50%);
+}
+
+body.theme-blorgzorx .character-panel.blorg {
+  background: rgba(126, 87, 194, 0.15);
+  border-color: rgba(179, 136, 255, 0.35);
+}
+
+body.theme-blorgzorx .character-panel.zorx {
+  background: rgba(56, 142, 60, 0.15);
+  border-color: rgba(105, 240, 174, 0.35);
+}
+
+body.theme-blorgzorx .comic-card:nth-child(odd) {
+  border-color: rgba(179, 136, 255, 0.25);
+}
+
+body.theme-blorgzorx .comic-card:nth-child(even) {
+  border-color: rgba(105, 240, 174, 0.25);
+}
+
+body.theme-blorgzorx .btn-primary {
+  background: linear-gradient(90deg, #7c4dff, #43a047);
+  color: #fff;
+}
+
+/* ── Val & Bernhard theme ── */
+body.theme-val-bernhard {
+  background: #f5f0e6;
+  color: #2c2416;
+}
+
+body.theme-val-bernhard .site-header {
+  background: #ebe4d4;
+  color: #2c2416;
+  border-bottom: 3px solid #2c2416;
+}
+
+body.theme-val-bernhard .site-logo span.mm,
+body.theme-val-bernhard .site-logo span.bz {
+  color: #2c2416;
+  background: none;
+  -webkit-text-fill-color: unset;
+}
+
+body.theme-val-bernhard .site-nav a:hover,
+body.theme-val-bernhard .site-nav a[aria-current="page"] {
+  background: rgba(44, 36, 22, 0.1);
+}
+
+body.theme-val-bernhard .section-title {
+  font-family: var(--font-retro);
+  color: #2c2416;
+}
+
+body.theme-val-bernhard .comic-card {
+  background: #fff;
+  border: 2px solid #2c2416;
+  box-shadow: 4px 4px 0 #2c2416;
+}
+
+body.theme-val-bernhard .comic-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #2c2416;
+}
+
+body.theme-val-bernhard .site-footer {
+  border-top: 2px solid #2c2416;
+  color: #2c2416;
+}
+
+body.theme-val-bernhard .btn-primary {
+  background: #2c2416;
+  color: #f5f0e6;
+  border-radius: 0;
+  box-shadow: 3px 3px 0 #8b7355;
+}
+
+/* ── Store theme ── */
+body.theme-store {
+  background: #121218;
+  color: #eceff1;
+}
+
+body.theme-store .site-header {
+  border-bottom: 2px dashed #ffab40;
+}
+
+body.theme-store .ad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem 0 4rem;
+}
+
+body.theme-store .ad-card {
+  background: linear-gradient(145deg, #1e1e28, #252532);
+  border: 2px solid rgba(255, 171, 64, 0.3);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition);
+}
+
+body.theme-store .ad-card::after {
+  content: "AD";
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 0.2rem 0.5rem;
+  background: #ff5722;
+  color: #fff;
+  border-radius: 4px;
+  letter-spacing: 0.1em;
+}
+
+body.theme-store .ad-card:hover {
+  transform: scale(1.02) rotate(-0.5deg);
+  border-color: #ffab40;
+}
+
+body.theme-store .ad-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+  color: #ffab40;
+}
+
+body.theme-store .ad-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  margin-bottom: 0.75rem;
+  opacity: 0.7;
+}
+
+body.theme-store .ad-price {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  margin: 1rem 0;
+  color: #69f0ae;
+}
+
+body.theme-store .ad-cta {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(90deg, #ff6d00, #ffab40);
+  color: #000;
+  font-weight: 700;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  animation: pulse-cta 2s ease infinite;
+}
+
+@keyframes pulse-cta {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 171, 64, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(255, 171, 64, 0);
+  }
+}
+
+body.theme-store .store-disclaimer {
+  text-align: center;
+  font-size: 0.8rem;
+  opacity: 0.5;
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+
+/* ── About ── */
+body.theme-about {
+  background: #0f0f14;
+  color: #e0e0e8;
+}
+
+body.theme-about .about-section {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body.theme-about .about-section h2 {
+  font-family: var(--font-display);
+  color: #b388ff;
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+body.theme-about .admin-callout {
+  background: rgba(79, 195, 247, 0.08);
+  border: 1px solid rgba(79, 195, 247, 0.25);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  margin-top: 2rem;
+}
+
+body.theme-about .admin-callout code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
